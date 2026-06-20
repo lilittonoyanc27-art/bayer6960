@@ -1,0 +1,6 @@
+{
+  "name": "Armenian-Spanish Numbers Practice",
+  "description": "Interactive Armenian to Spanish numbers training application and lookups up to 100,000",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
